@@ -38,9 +38,4 @@ const UserSchema = new Schema({
         get: formatWebsite
     }
 });
-
-UserSchema.set('toJSON', {
-    getters: true
-});
-
 mongoose.model('User', UserSchema);
